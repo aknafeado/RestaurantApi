@@ -1,0 +1,82 @@
+{
+  "menu": [
+    {
+      "category": "Starters",
+      "items": [
+        {
+          "name": "House Smoked Wings",
+          "price": 12.0,
+          "description": "6 house smoked wings tossed in house hickory dry rub. Served with celery & bleu cheese or ranch"
+        },
+        {
+          "name": "Sweet Potato Fries",
+          "price": 8.0,
+          "description": "Sweet Potato Fries dusted with rosemary salt & served with smoked honey",
+          "tag": "Chef Recommend"
+        },
+        {
+          "name": "Crispy Brussel Sprouts",
+          "price": 10.0,
+          "description": "Crispy fried brussel sprouts topped with crispy bacon lardons, feta cheese, balsamic reduction & green onions"
+        },
+        {
+          "name": "Sesame Seared Tuna",
+          "price": 22.0,
+          "description": "6oz tuna steak seared rare. Served atop a small Kale Slaw salad with fennel vinaigrette, pickled red onion"
+        }
+      ]
+    },
+    {
+      "category": "Main Courses",
+      "items": [
+        {
+          "name": "BBQ Ribs",
+          "price": 26.0,
+          "currency": "€",
+          "description": "1/2 rack of house smoked ribs brushed with zesty BBQ sauce. Served with kaleslaw, french fries, & corn bread muffin served with a side of honey cinnamon butter"
+        },
+        {
+          "name": "Grilled Salmon",
+          "price": 28.0,
+          "description": "Eco-friendly grilled Norwegian salmon, wild rice, roasted butternut squash & brussel sprouts. Topped with garlic-rosemary lemon butter"
+        },
+        {
+          "name": "Cavatappi Pasta",
+          "price": 18.0,
+          "description": "Butternut squash, brussels sprouts, parmesan, & white wine cream sauce"
+        },
+        {
+          "name": "Summertime Pesto Pasta",
+          "price": 21.0,
+          "description": "Fettuccine, nut-free pesto, shaved parm, cherry tomatoes + summer vegetables",
+          "tag": "Original Taste"
+        }
+      ]
+    },
+    {
+      "category": "Cocktails",
+      "items": [
+        {
+          "name": "The Vintage",
+          "price": 12.0,
+          "description": "Four Roses, brown sugar simple, fresh squeezed orange juice, & barrel aged whiskey bitters stirred to perfection"
+        },
+        {
+          "name": "When Life Gives You Lemons",
+          "price": 10.0,
+          "description": "House-infused cucumber vodka, fresh lemon, simple, & garnished with a cucumber"
+        },
+        {
+          "name": "Jesse Gemstone",
+          "price": 10.0,
+          "description": "Your choice of gin or vodka, St. Germaine, lemon simple syrup, muddled strawberries & topped with soda"
+        },
+        {
+          "name": "Bebida Margarita",
+          "price": 12.0,
+          "description": "House-infused pineapple & jalapeno tequila, house made sour, & orange liqueur served on the rocks with salt & sugar rim"
+        }
+      ]
+    }
+  ]
+}
